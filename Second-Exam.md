@@ -1,4 +1,4 @@
-# Second Exam 2023 - 1st Semester
+# 2023 - 1st Semester
 
 ## Equipo de Trabajo
 
